@@ -1,1 +1,1 @@
-welcome to my wiki
+1. [project proposals](https://github.com/Jalagarto/my_wiki/blob/master/project_proposals.md)
